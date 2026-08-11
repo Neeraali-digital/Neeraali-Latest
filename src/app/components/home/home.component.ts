@@ -133,19 +133,7 @@ export class HomeComponent implements OnInit, OnDestroy, AfterViewInit {
   }
 
   private loadServices() {
-    this.adminDataService.getPublicServices().subscribe({
-      next: (services: Service[]) => {
-        if (services && services.length > 0) {
-          this.services = services;
-        } else {
-          this.loadFallbackServices();
-        }
-      },
-      error: (error: any) => {
-        console.error('Failed to load services:', error);
-        this.loadFallbackServices();
-      }
-    });
+    this.loadFallbackServices();
   }
 
   private loadFallbackServices() {
