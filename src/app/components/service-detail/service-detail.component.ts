@@ -65,19 +65,7 @@ export class ServiceDetailComponent implements OnInit {
   }
 
   loadServices() {
-    this.adminDataService.getPublicServices().subscribe({
-      next: (services: Service[]) => {
-        if (services && services.length > 0) {
-          this.processServices(services);
-        } else {
-          this.loadFallbackServices();
-        }
-      },
-      error: (error: any) => {
-        console.error('Failed to load services:', error);
-        this.loadFallbackServices();
-      }
-    });
+    this.loadFallbackServices();
   }
 
   private loadFallbackServices() {
