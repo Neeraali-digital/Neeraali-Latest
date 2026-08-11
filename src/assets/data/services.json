@@ -1,0 +1,591 @@
+[
+  {
+    "id": 1,
+    "name": "Brand Identity",
+    "description": "Build recognition and trust with powerful brand systems.",
+    "features": [],
+    "price": "",
+    "status": "active",
+    "order": 1,
+    "hero_section": {
+      "title": "Build a Brand People Remember",
+      "subtitle": "Branding Identity",
+      "description": "Branding isn’t just about a logo — it’s about creating a powerful identity that people instantly connect with. At Neeraali Digital, we build brands that stand out, speak clearly, and leave a lasting impression.",
+      "button_text": "Start Your Branding Project"
+    },
+    "services_section": [
+      {
+        "icon": "auto_awesome",
+        "title": "Brand Strategy",
+        "description": "We define your purpose, positioning, audience, messaging, and value proposition to build a strong foundation."
+      },
+      {
+        "icon": "design_services",
+        "title": "Brand Identity Design",
+        "description": "We create memorable logos, color palettes, typography, patterns, and visual assets that make your brand instantly recognizable."
+      },
+      {
+        "icon": "menu_book",
+        "title": "Brand Guidelines",
+        "description": "We design detailed brand guidelines covering logo usage, colors, typography, tone of voice, and communication rules."
+      },
+      {
+        "icon": "message",
+        "title": "Brand Messaging",
+        "description": "We craft engaging taglines, brand stories, missions, and messaging frameworks that reflect who you truly are."
+      },
+      {
+        "icon": "autorenew",
+        "title": "Rebranding Services",
+        "description": "We help modernize your brand while keeping your original essence intact."
+      },
+      {
+        "icon": "inventory_2",
+        "title": "Packaging & Print Design",
+        "description": "From labels to boxes to marketing materials, we design packaging that blends creativity with functionality."
+      },
+      {
+        "icon": "web",
+        "title": "Website Branding",
+        "description": "We build brand-aligned website designs that are stunning, user-friendly, and conversion-focused."
+      }
+    ],
+    "faq_section": [
+      {
+        "question": "Why is branding important?",
+        "answer": "Branding shapes how customers see your business. Strong branding builds trust, improves recognition, and drives long-term growth."
+      },
+      {
+        "question": "What does your branding package include?",
+        "answer": "Brand strategy, logo design, identity system, color palette, typography, messaging, guidelines, and essential brand assets."
+      },
+      {
+        "question": "Can I get only a logo?",
+        "answer": "Yes, but we recommend a full identity system for better consistency and long-term results."
+      },
+      {
+        "question": "Do you offer rebranding?",
+        "answer": "Absolutely! We help refresh and evolve existing brands while retaining what makes them unique."
+      },
+      {
+        "question": "How long will branding take?",
+        "answer": "Most branding projects take 2–6 weeks depending on scope. Full strategies may take longer."
+      },
+      {
+        "question": "Do you support marketing after branding?",
+        "answer": "Yes! We offer digital marketing, content creation, performance ads, and social media management to help you launch and grow your brand."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Digital Marketing",
+    "description": "SEO, PPC, Email & Content strategies that get you discovered.",
+    "features": [],
+    "price": "",
+    "status": "active",
+    "order": 2,
+    "hero_section": {
+      "title": "Marketing That Actually Works",
+      "subtitle": "Digital Marketing",
+      "description": "Digital marketing isn’t just about showing up online—it’s about showing results. At Neeraali Digital, we create smart, impactful strategies that help your brand connect with the right audience, tell the right story, and get real business results.",
+      "button_text": "Start Your Marketing Campaign"
+    },
+    "services_section": [
+      {
+        "icon": "search",
+        "title": "Search Engine Optimization (SEO)",
+        "description": "Be seen where it matters most. Our SEO strategies help your website rank higher, attract quality traffic, and convert visitors into customers."
+      },
+      {
+        "icon": "thumb_up",
+        "title": "Social Media Marketing (SMM)",
+        "description": "Turn your social media into a growth engine. From creative campaigns to community building, we make your brand stand out on Instagram, Facebook, LinkedIn, and beyond."
+      },
+      {
+        "icon": "trending_up",
+        "title": "Performance Marketing",
+        "description": "Spend smarter, not more. We run data-driven ad campaigns across Google and Meta that focus on conversions, ROI, and real business outcomes."
+      },
+      {
+        "icon": "article",
+        "title": "Content Marketing",
+        "description": "Good content builds trust. We craft blogs, videos, and brand stories that educate, inspire, and persuade—so your audience stays connected and engaged."
+      },
+      {
+        "icon": "email",
+        "title": "Email & Automation Campaigns",
+        "description": "Build relationships that last. Personalized email and automation strategies help you stay in touch, nurture leads, and drive repeat business."
+      },
+      {
+        "icon": "stars",
+        "title": "Online Reputation Management (ORM)",
+        "description": "Your online reputation is your digital first impression. We help you monitor, manage, and improve it—keeping your brand’s image positive and trustworthy."
+      }
+    ],
+    "faq_section": [
+      {
+        "question": "How do you measure success?",
+        "answer": "We track what really matters—leads, traffic, conversions, and ROI. Every campaign includes detailed reports and analytics so you can see your growth."
+      },
+      {
+        "question": "Which platforms do you focus on?",
+        "answer": "We manage campaigns across Google Ads, Meta (Facebook & Instagram), LinkedIn, YouTube, and other emerging platforms—wherever your audience spends time."
+      },
+      {
+        "question": "Can I get a custom marketing plan?",
+        "answer": "Of course! Every brand is different. We create customized digital marketing strategies that align perfectly with your goals and budget."
+      },
+      {
+        "question": "Do you handle branding and content too?",
+        "answer": "Yes! Our creative team handles everything from design to storytelling, ensuring your brand looks great and communicates effectively."
+      },
+      {
+        "question": "When will I start seeing results?",
+        "answer": "Paid campaigns can show impact within weeks, while organic growth through SEO usually takes a few months. We balance both for quick wins and lasting growth."
+      },
+      {
+        "question": "Do you offer ongoing support?",
+        "answer": "Yes, we manage long-term marketing campaigns with continuous optimization and support—so your brand keeps growing month after month."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Web Solutions",
+    "description": "High-performing, conversion-ready websites that work as your best sales tool.",
+    "features": [],
+    "price": "",
+    "status": "active",
+    "order": 3,
+    "hero_section": {
+      "title": "High-Performing Digital Ecosystems Built for Scale",
+      "subtitle": "Web Solutions",
+      "description": "A website is no longer just a digital brochure; it’s the engine that powers your business. At Neeraali Digital, we combine cutting-edge technology with strategic design to build high-performance web solutions.",
+      "button_text": "Start Your Web Project"
+    },
+    "services_section": [
+      {
+        "icon": "code",
+        "title": "End-to-End Full Stack Development",
+        "description": "Your vision, engineered to perfection. We build powerful, custom web applications using MERN, PHP, or Python, ensuring clean, scalable code that powers your specific business logic."
+      },
+      {
+        "icon": "cloud",
+        "title": "Cloud Deployment & Server Management",
+        "description": "Go live without the headache. We handle the entire technical infrastructure—from setting up complex cloud environments (AWS, Google Cloud) to managing hosting and ensuring 99.9% uptime."
+      },
+      {
+        "icon": "shopping_cart",
+        "title": "E-Commerce & Retail Ecosystems",
+        "description": "Turn traffic into revenue. We build high-converting online stores using Shopify, WooCommerce, or custom builds, featuring secure payment gateways and seamless inventory management."
+      },
+      {
+        "icon": "school",
+        "title": "EdTech & Specialized Web Portals",
+        "description": "Beyond standard websites. We specialize in building complex platforms for specific industries, such as Learning Management Systems (LMS), student dashboards, and interactive virtual classrooms."
+      },
+      {
+        "icon": "business",
+        "title": "Custom Enterprise & SaaS Solutions",
+        "description": "Any project, any complexity. We design bespoke digital solutions, including SaaS products and corporate intranets, tailored to your unique operational needs and capable of enterprise-level growth."
+      },
+      {
+        "icon": "security",
+        "title": "Maintenance, Security & Optimization",
+        "description": "A website is never truly \"finished.\" We provide ongoing support including speed optimization, SSL security management, and regular updates to ensure your site remains fast and safe."
+      }
+    ],
+    "faq_section": [
+      {
+        "question": "What tech stacks do you specialize in?",
+        "answer": "We are proficient in a wide range, including JavaScript frameworks (React, Node.js), PHP (Laravel, WordPress), Python (Django), and various database technologies."
+      },
+      {
+        "question": "Can you handle the server setup?",
+        "answer": "Yes. We handle end-to-end deployment, including configuring cloud servers (AWS, DigitalOcean, etc.), setting up domain names, and managing SSL certificates."
+      },
+      {
+        "question": "Do you build platforms for education (EdTech)?",
+        "answer": "Absolutely. We have experience building specific features for education, such as video streaming integration, quiz modules, and user progression tracking."
+      },
+      {
+        "question": "Will I be able to update the site myself?",
+        "answer": "Yes. Whether it's a custom build or a CMS, we provide admin panels that allow you to easily update content, products, or user data without coding."
+      },
+      {
+        "question": "How do you ensure website security?",
+        "answer": "We implement industry-standard security measures including firewalls, data encryption, regular security patches, and automated backups to protect your data."
+      },
+      {
+        "question": "Do you offer support after the website is live?",
+        "answer": "Yes. We offer flexible maintenance packages to handle server monitoring, bug fixes, and performance optimization so your site always runs smoothly."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Social Media",
+    "description": "Creative storytelling that builds loyal communities.",
+    "features": [],
+    "price": "",
+    "status": "active",
+    "order": 4,
+    "hero_section": {
+      "title": "Build Meaningful Connections That Drive Business Growth",
+      "subtitle": "Social Media Marketing",
+      "description": "Your customers are scrolling right now. Make sure they're seeing your brand. We create social media strategies that build communities, drive engagement, and convert followers into loyal customers.",
+      "button_text": "Grow Your Social Presence"
+    },
+    "services_section": [
+      {
+        "icon": "insights",
+        "title": "Social Media Strategy",
+        "description": "Customized strategies aligned with your business goals. Audience analysis, content pillars, platform selection, and KPI framework that guides all activities."
+      },
+      {
+        "icon": "create",
+        "title": "Content Creation & Management",
+        "description": "Engaging posts, stories, and videos that capture attention. Professional photography, graphic design, copywriting, and video editing that reflects your brand personality."
+      },
+      {
+        "icon": "forum",
+        "title": "Community Management",
+        "description": "Active engagement with your audience. Responding to comments, messages, and mentions, building relationships that foster loyalty and advocacy."
+      },
+      {
+        "icon": "campaign",
+        "title": "Social Media Advertising",
+        "description": "Targeted paid campaigns that reach your ideal customers. Facebook Ads, Instagram Ads, LinkedIn Ads, and Twitter Ads optimized for conversions and ROI."
+      },
+      {
+        "icon": "people",
+        "title": "Influencer Coordination",
+        "description": "Strategic partnerships with relevant influencers. Campaign management from identification to execution, ensuring authentic brand advocacy."
+      },
+      {
+        "icon": "analytics",
+        "title": "Analytics & Reporting",
+        "description": "Comprehensive tracking of performance metrics. Detailed reports showing reach, engagement, conversions, and ROI with actionable insights for improvement."
+      }
+    ],
+    "faq_section": [
+      {
+        "question": "Which social media platforms should we be on?",
+        "answer": "It depends on where your audience spends time and your business goals. B2B companies often prioritize LinkedIn, while B2C brands focus on Instagram and Facebook. We'll recommend the right platforms based on your target audience and objectives."
+      },
+      {
+        "question": "How often should we post?",
+        "answer": "Frequency varies by platform and strategy. Generally, we recommend 4-7 posts per week on Facebook/Instagram, daily on Twitter, and 3-5 times weekly on LinkedIn. Quality always trumps quantity—we focus on consistent, valuable content."
+      },
+      {
+        "question": "Do you create all the content?",
+        "answer": "Yes. Our team handles everything from photography and graphic design to copywriting and video production. We can also work with content you provide, editing and optimizing it for social media performance."
+      },
+      {
+        "question": "How do you measure success?",
+        "answer": "We track metrics aligned with your goals—awareness (reach, impressions), engagement (likes, comments, shares), and conversions (leads, sales, website traffic). Monthly reports provide clear visibility into campaign performance and ROI."
+      },
+      {
+        "question": "What's the difference between organic and paid social media?",
+        "answer": "Organic refers to unpaid content visible to your followers. Paid involves advertising to reach beyond your current audience with targeting options. Most successful strategies combine both for maximum impact."
+      },
+      {
+        "question": "Can you handle negative comments or crisis situations?",
+        "answer": "Absolutely. We monitor your accounts continuously and have protocols for handling negative feedback professionally. Our community management approach turns potential issues into opportunities to showcase excellent customer service."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Creative Design",
+    "description": "From social creatives to campaigns that make people stop scrolling.",
+    "features": [],
+    "price": "",
+    "status": "active",
+    "order": 5,
+    "hero_section": {
+      "title": "Visual Communication That Captivates and Converts",
+      "subtitle": "Creative Design Services",
+      "description": "Great design isn't just aesthetically pleasing—it's strategic communication that influences perception and drives action. We create compelling visual experiences that make your brand unforgettable.",
+      "button_text": "Start Your Design Project"
+    },
+    "services_section": [
+      {
+        "icon": "brush",
+        "title": "Brand Identity Design",
+        "description": "Complete brand systems including logos, colors, typography, and guidelines. Visual identities that capture your essence and build recognition."
+      },
+      {
+        "icon": "description",
+        "title": "Marketing Collateral",
+        "description": "Brochures, flyers, posters, banners, and promotional materials. Print and digital designs that effectively communicate your marketing messages."
+      },
+      {
+        "icon": "imagesearch_roller",
+        "title": "Digital Graphics",
+        "description": "Social media graphics, web banners, email templates, and digital ads. Optimized designs that perform across all digital channels."
+      },
+      {
+        "icon": "inventory",
+        "title": "Packaging Design",
+        "description": "Product packaging that stands out on shelves and online. Designs that protect, inform, and persuade customers to choose your product."
+      },
+      {
+        "icon": "slideshow",
+        "title": "Presentation Design",
+        "description": "Professional presentations that impress and persuade. Sales decks, investor pitches, and corporate presentations with impactful visual storytelling."
+      },
+      {
+        "icon": "draw",
+        "title": "Illustration & Infographics",
+        "description": "Custom illustrations and data visualizations. Complex information transformed into engaging, easy-to-understand visual content."
+      }
+    ],
+    "faq_section": [
+      {
+        "question": "What's the typical turnaround time?",
+        "answer": "Simple designs like social media graphics or flyers take 2-3 business days. Complex projects like brand identities or packaging design take 3-4 weeks. Rush services available for urgent deadlines."
+      },
+      {
+        "question": "How many revisions are included?",
+        "answer": "Most packages include 2-3 revision rounds. We work collaboratively to get designs right the first time, but we're committed to your satisfaction and will work until you're happy with the result."
+      },
+      {
+        "question": "Do you provide print-ready files?",
+        "answer": "Yes. For print projects, we deliver high-resolution files with proper bleeds, color modes, and specifications. We can also coordinate directly with your printer to ensure perfect output."
+      },
+      {
+        "question": "Can you match our existing brand guidelines?",
+        "answer": "Absolutely. If you have established brand guidelines, we'll follow them precisely. If you don't have formal guidelines but have existing materials, we'll extract and document your brand standards."
+      },
+      {
+        "question": "What file formats will I receive?",
+        "answer": "You'll receive appropriate formats for your needs—typically AI, EPS, PDF for print; PNG, JPG, SVG for digital use. We provide files optimized for both print and digital applications."
+      },
+      {
+        "question": "Do you offer ongoing design support?",
+        "answer": "Yes. Many clients benefit from monthly retainers for ongoing design needs. We also offer project-based work and flexible arrangements based on your requirements and budget."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Performance Marketing",
+    "description": "ROI-driven campaigns that convert and scale.",
+    "features": [],
+    "price": "",
+    "status": "active",
+    "order": 6,
+    "hero_section": {
+      "title": "Marketing That Pays for Itself",
+      "subtitle": "Performance Marketing",
+      "description": "Stop wasting money on campaigns that don't deliver. We create performance marketing strategies where every rupee is accountable—driving measurable leads, sales, and revenue growth.",
+      "button_text": "Drive Measurable Results"
+    },
+    "services_section": [
+      {
+        "icon": "ads_click",
+        "title": "Google Ads Management",
+        "description": "Search, Shopping, Display, and YouTube campaigns optimized for conversions. Advanced targeting, bidding strategies, and continuous optimization that maximizes ROI."
+      },
+      {
+        "icon": "campaign",
+        "title": "Social Media Advertising",
+        "description": "Facebook, Instagram, LinkedIn, and Twitter ads that drive action. Precise audience targeting, compelling creative, and conversion optimization for profitable campaigns."
+      },
+      {
+        "icon": "display_settings",
+        "title": "Programmatic Display Advertising",
+        "description": "Automated ad buying across millions of websites. Retargeting, audience targeting, and real-time bidding that reaches potential customers everywhere they browse."
+      },
+      {
+        "icon": "handshake",
+        "title": "Affiliate Marketing",
+        "description": "Performance-based partnerships that expand your reach. Recruiting, managing, and optimizing affiliate relationships that drive incremental sales."
+      },
+      {
+        "icon": "trending_up",
+        "title": "Conversion Rate Optimization",
+        "description": "Turn more visitors into customers. Landing page testing, funnel optimization, and user experience improvements that maximize campaign performance."
+      },
+      {
+        "icon": "analytics",
+        "title": "Marketing Analytics & Attribution",
+        "description": "Advanced tracking and multi-touch attribution models. Clear understanding of what's working, what's not, and where to invest for maximum return."
+      }
+    ],
+    "faq_section": [
+      {
+        "question": "What's the minimum budget required?",
+        "answer": "Effective performance marketing typically starts at ₹50,000-₹75,000 monthly for single-channel campaigns. Multi-channel strategies require ₹1.5-2 lakhs monthly. Budget recommendations depend on your goals, industry, and competition levels."
+      },
+      {
+        "question": "How quickly will we see results?",
+        "answer": "Initial data comes within days, but meaningful optimization requires 30-45 days of testing. Most campaigns show clear performance trends within 60-90 days. We provide weekly updates showing progress toward your goals."
+      },
+      {
+        "question": "What's your fee structure?",
+        "answer": "We work on percentage-of-spend models (typically 15-20%) or fixed monthly retainers depending on campaign complexity. Our fees align with your success—we grow when your campaigns perform."
+      },
+      {
+        "question": "How do you define success?",
+        "answer": "Success metrics are defined collaboratively—leads, sales, revenue, or specific ROI targets. We focus on business outcomes that matter to you, not vanity metrics like clicks and impressions."
+      },
+      {
+        "question": "What kind of ROI can we expect?",
+        "answer": "ROI varies by industry, product margins, and sales cycle. Most e-commerce campaigns target 300-500% ROAS (Return on Ad Spend). B2B lead generation focuses on cost-per-lead targets. We set realistic expectations based on your specific situation."
+      },
+      {
+        "question": "Do you guarantee results?",
+        "answer": "While we can't guarantee specific outcomes (too many variables beyond our control), we guarantee our expertise, effort, and commitment. Our track record shows consistent success, and we're transparent about what's possible in your market."
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Video Production",
+    "description": "Visual stories that inspire, engage, and sell.",
+    "features": [],
+    "price": "",
+    "status": "active",
+    "order": 7,
+    "hero_section": {
+      "title": "Stories That Move People and Drive Action",
+      "subtitle": "Video Production",
+      "description": "Video is the most powerful medium for communication. We produce compelling video content that captures attention, evokes emotion, and drives measurable business results across all platforms.",
+      "button_text": "Bring Your Story to Life"
+    },
+    "services_section": [
+      {
+        "icon": "business",
+        "title": "Corporate Videos",
+        "description": "Company profiles, culture videos, and internal communications. Professional productions that build credibility and showcase your organization's strengths."
+      },
+      {
+        "icon": "play_circle",
+        "title": "Product & Explainer Videos",
+        "description": "Showcase products or explain complex concepts simply. Engaging videos that educate prospects and accelerate purchase decisions."
+      },
+      {
+        "icon": "smart_display",
+        "title": "Social Media Videos",
+        "description": "Short-form content optimized for social platforms. Attention-grabbing videos designed for Instagram Reels, YouTube Shorts, and TikTok that drive engagement."
+      },
+      {
+        "icon": "video_library",
+        "title": "Commercial & Advertising",
+        "description": "High-impact promotional videos that persuade and convert. Concepts, scripts, and production that communicates your value proposition powerfully."
+      },
+      {
+        "icon": "stars",
+        "title": "Testimonial & Case Study Videos",
+        "description": "Customer stories that build trust and credibility. Authentic testimonials that provide social proof and influence buying decisions."
+      },
+      {
+        "icon": "animation",
+        "title": "Animation & Motion Graphics",
+        "description": "2D/3D animation, kinetic typography, and visual effects. Perfect for explaining abstract concepts, data visualization, or when live action isn't suitable."
+      }
+    ],
+    "faq_section": [
+      {
+        "question": "How much does video production cost?",
+        "answer": "Costs vary based on complexity—simple social videos start at ₹25,000, while full corporate productions range from ₹1.5-5 lakhs. Factors include shoot duration, crew size, locations, actors, and post-production complexity."
+      },
+      {
+        "question": "How long does production take?",
+        "answer": "Simple videos can be completed in 1-2 weeks. Comprehensive productions typically take 3-6 weeks from kickoff to final delivery, including pre-production, filming, and post-production."
+      },
+      {
+        "question": "Do you provide scriptwriting?",
+        "answer": "Yes. Our team includes experienced scriptwriters who develop concepts and scripts aligned with your objectives. We collaborate with you throughout the writing process."
+      },
+      {
+        "question": "Where do you film?",
+        "answer": "We film anywhere needed—your office, production facilities, our studio, or location shoots. We scout locations, handle permits, and manage all logistics."
+      },
+      {
+        "question": "Can you work with our existing footage?",
+        "answer": "Absolutely. We can edit and enhance existing footage, integrate it with new content, or repurpose it for different platforms and purposes."
+      },
+      {
+        "question": "What about distribution?",
+        "answer": "Beyond production, we help with distribution strategy—optimizing videos for different platforms, YouTube SEO, paid promotion, and integration into your marketing campaigns."
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Influencer Marketing",
+    "description": "Real voices. Real impact. Real growth.",
+    "features": [],
+    "price": "",
+    "status": "active",
+    "order": 8,
+    "hero_section": {
+      "title": "Leverage Trusted Voices to Reach Engaged Audiences",
+      "subtitle": "Influencer Marketing",
+      "description": "People trust people, not ads. We connect your brand with the right influencers who authentically advocate for your products and drive real business results through genuine recommendations.",
+      "button_text": "Start Your Influencer Campaign"
+    },
+    "services_section": [
+      {
+        "icon": "strategy",
+        "title": "Influencer Strategy",
+        "description": "Customized influencer marketing strategies aligned with business objectives. Platform selection, influencer tier recommendations, and campaign frameworks."
+      },
+      {
+        "icon": "person_search",
+        "title": "Influencer Discovery & Vetting",
+        "description": "Data-driven identification of relevant influencers. Audience analysis, engagement verification, and brand fit assessment beyond follower counts."
+      },
+      {
+        "icon": "manage_accounts",
+        "title": "Campaign Management",
+        "description": "Complete execution from brief creation to content approval. We handle negotiations, contracts, deliverable management, and quality control."
+      },
+      {
+        "icon": "handshake",
+        "title": "Content Collaboration",
+        "description": "Creative direction ensuring brand alignment while preserving influencer authenticity. Guidelines that empower influencers to create compelling content their audience trusts."
+      },
+      {
+        "icon": "track_changes",
+        "title": "Performance Tracking",
+        "description": "Comprehensive analytics tracking reach, engagement, conversions, and ROI. Clear reporting shows campaign impact on your business metrics."
+      },
+      {
+        "icon": "favorite",
+        "title": "Long-Term Partnerships",
+        "description": "Building sustained relationships with brand ambassadors. Ongoing collaborations that deepen audience connection and drive cumulative results."
+      }
+    ],
+    "faq_section": [
+      {
+        "question": "How do you find the right influencers?",
+        "answer": "We use specialized tools to analyze influencer audiences, engagement rates, content quality, and brand affinity. Beyond data, we manually vet authenticity, audience demographics, and previous brand partnerships to ensure genuine fit."
+      },
+      {
+        "question": "What's the difference between nano, micro, and macro influencers?",
+        "answer": "Nano (<10K followers) offer highly engaged niche audiences. Micro (10K-100K) balance reach and engagement. Macro (100K-1M) provide broader reach. Mega/celebrity (1M+) deliver maximum awareness. The right choice depends on your goals and budget."
+      },
+      {
+        "question": "How much does influencer marketing cost?",
+        "answer": "Costs vary widely—nano influencers may work for product, while celebrities command lakhs per post. Total campaign budgets typically range from ₹1-10 lakhs depending on influencer tier, number of posts, and campaign scope."
+      },
+      {
+        "question": "How do you prevent fake followers and engagement?",
+        "answer": "We use specialized audit tools to detect fake followers and engagement. We analyze audience authenticity, engagement patterns, and historical performance. Only influencers passing rigorous vetting are recommended."
+      },
+      {
+        "question": "What kind of ROI can we expect?",
+        "answer": "ROI varies by industry and campaign type. Awareness campaigns track reach and engagement. Performance campaigns measure conversions, sales, and cost-per-acquisition. Most campaigns deliver 3-5X ROI when executed strategically."
+      },
+      {
+        "question": "Can you handle product seeding and gifting?",
+        "answer": "Yes. We manage product gifting campaigns, coordinate logistics, track influencer responses, and organize content from organic posts. This builds relationships and generates authentic content cost-effectively."
+      }
+    ]
+  }
+]

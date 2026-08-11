@@ -1,4 +1,5 @@
- import { Component, OnInit, OnDestroy, AfterViewInit } from '@angular/core';
+import { Component, OnInit, OnDestroy, AfterViewInit } from '@angular/core';
+import { HttpClient } from '@angular/common/http';
 import { CommonModule } from '@angular/common';
 import { FormsModule } from '@angular/forms';
 import { Router } from '@angular/router';
@@ -123,7 +124,7 @@ export class HomeComponent implements OnInit, OnDestroy, AfterViewInit {
     message: ''
   };
 
-  constructor(private router: Router, private adminDataService: AdminDataService, private publicDataService: PublicDataService) {}
+  constructor(private router: Router, private adminDataService: AdminDataService, private publicDataService: PublicDataService, private http: HttpClient) {}
 
   ngOnInit() {
     this.startSlideShow();
@@ -134,10 +135,26 @@ export class HomeComponent implements OnInit, OnDestroy, AfterViewInit {
   private loadServices() {
     this.adminDataService.getPublicServices().subscribe({
       next: (services: Service[]) => {
-        this.services = services;
+        if (services && services.length > 0) {
+          this.services = services;
+        } else {
+          this.loadFallbackServices();
+        }
       },
       error: (error: any) => {
         console.error('Failed to load services:', error);
+        this.loadFallbackServices();
+      }
+    });
+  }
+
+  private loadFallbackServices() {
+    this.http.get<Service[]>('assets/data/services.json').subscribe({
+      next: (services) => {
+        this.services = services;
+      },
+      error: (err) => {
+        console.error('Failed to load fallback services:', err);
       }
     });
   }

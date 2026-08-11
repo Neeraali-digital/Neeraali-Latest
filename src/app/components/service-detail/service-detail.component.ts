@@ -1,4 +1,5 @@
 import { Component, OnInit, inject } from '@angular/core';
+import { HttpClient } from '@angular/common/http';
 import { CommonModule } from '@angular/common';
 import { ActivatedRoute, Router } from '@angular/router';
 import { AdminDataService, Service } from '../../admin/services/admin-data.service';
@@ -55,7 +56,8 @@ export class ServiceDetailComponent implements OnInit {
 
   constructor(
     private route: ActivatedRoute,
-    private router: Router
+    private router: Router,
+    private http: HttpClient
   ) {}
 
   ngOnInit() {
@@ -65,27 +67,47 @@ export class ServiceDetailComponent implements OnInit {
   loadServices() {
     this.adminDataService.getPublicServices().subscribe({
       next: (services: Service[]) => {
-        this.services = services.filter((service: Service) => service.status === 'active');
-        this.route.params.subscribe(params => {
-          const serviceId = params['id'];
-          // Find service by name slug
-          const serviceName = serviceId.replace(/-/g, ' ').toLowerCase();
-          this.service = this.services.find(s => s.name.toLowerCase() === serviceName) || null;
-          if (!this.service) {
-            this.router.navigate(['/']);
-          } else {
-            // Initialize FAQs when service is loaded
-            this.faqs = this.service.faq_section ? this.service.faq_section.map(faq => ({
-              question: faq.question,
-              answer: faq.answer,
-              isOpen: false
-            })) : [];
-          }
-        });
+        if (services && services.length > 0) {
+          this.processServices(services);
+        } else {
+          this.loadFallbackServices();
+        }
       },
       error: (error: any) => {
         console.error('Failed to load services:', error);
+        this.loadFallbackServices();
+      }
+    });
+  }
+
+  private loadFallbackServices() {
+    this.http.get<Service[]>('assets/data/services.json').subscribe({
+      next: (services) => {
+        this.processServices(services);
+      },
+      error: (err) => {
+        console.error('Failed to load fallback services:', err);
         this.router.navigate(['/']);
+      }
+    });
+  }
+
+  private processServices(services: Service[]) {
+    this.services = services.filter((service: Service) => service.status === 'active');
+    this.route.params.subscribe(params => {
+      const serviceId = params['id'];
+      // Find service by name slug
+      const serviceName = serviceId.replace(/-/g, ' ').toLowerCase();
+      this.service = this.services.find(s => s.name.toLowerCase() === serviceName) || null;
+      if (!this.service) {
+        this.router.navigate(['/']);
+      } else {
+        // Initialize FAQs when service is loaded
+        this.faqs = this.service.faq_section ? this.service.faq_section.map(faq => ({
+          question: faq.question,
+          answer: faq.answer,
+          isOpen: false
+        })) : [];
       }
     });
   }
